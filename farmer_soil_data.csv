@@ -1,0 +1,16 @@
+test_id,farmer_id,farmer_name,test_date,soil_type,ph,nitrogen,phosphorus,potassium,organic_carbon,electrical_conductivity,report_filename,updated_at
+5e411fc2-66e0-417d-a1a5-874ec2476aed,FARMER001,Rajesh Patil,2026-12-09,Black Soil,6.6,283.94,41.04,256.21,0.41,1.17,demo_soil_report_2.pdf,2026-12-11 11:53:21
+4dafc804-d9a1-4e32-bace-2b35ad15e6cf,FARMER002,Suresh Sharma,2026-10-17,Red Soil,6.2,116.74,22.3,130.3,0.48,0.65,demo_soil_report_2.pdf,2026-12-11 11:53:21
+44d5cdcd-480e-4486-9ead-b66b0b252ec7,FARMER003,Amit Verma,2026-10-25,Alluvial Soil,7.4,258.86,38.49,142.24,0.62,0.39,demo_soil_report_2.pdf,2026-12-11 11:53:21
+5bd5f9ee-3fcb-44c8-ae04-e423642ab868,FARMER004,Vijay Deshmukh,2026-10-24,Black Soil,7.4,183.76,49.48,217.46,0.6,1.13,demo_soil_report_2.pdf,2026-12-11 11:53:21
+5c38214b-dbae-401a-992a-4735c8af3989,FARMER005,Ramesh Pawar,2026-10-07,Loamy Soil,6.6,230.41,53.96,208.91,0.67,0.41,demo_soil_report_2.pdf,2026-12-11 11:53:21
+0e82f976-39df-4554-97c2-c06d11509d91,FARMER006,Sunil Jadhav,2026-11-29,Red Soil,6.3,194.82,30.15,191.89,0.56,0.74,demo_soil_report_2.pdf,2026-12-11 11:53:21
+6e8a5ed5-2c2c-447b-977b-3208cebe76b4,FARMER007,Mahesh Kulkarni,2026-11-14,Black Soil,7.8,236.67,24.19,256.99,0.78,0.76,demo_soil_report_2.pdf,2026-12-11 11:53:21
+f80c9eda-8fc6-4de4-ada5-7596ce193dd7,FARMER008,Anil Singh,2026-11-28,Sandy Soil,6.0,130.86,33.15,92.44,0.32,0.55,demo_soil_report_2.pdf,2026-12-11 11:53:21
+1303e833-f129-4a67-8e86-5fc716c43c5b,FARMER009,Prakash More,2026-10-10,Alluvial Soil,7.3,292.51,31.53,264.96,0.77,0.85,demo_soil_report_2.pdf,2026-12-11 11:53:21
+6dcc89f7-a45f-4db7-90aa-e5f328299420,FARMER010,Deepak Yadav,2026-11-09,Clay Soil,6.9,204.26,26.66,176.78,0.57,1.24,demo_soil_report_2.pdf,2026-12-11 11:53:21
+35efe5eb-ef82-4b43-8009-10837433193f,FARMER011,Ganesh Shinde,2026-12-10,Black Soil,7.2,216.11,29.97,155.53,0.7,0.7,demo_soil_report_2.pdf,2026-12-11 11:53:21
+cc8931cd-29da-4c84-a622-2ecdd5e476f7,FARMER012,Santosh Gupta,2026-11-25,Loamy Soil,6.9,188.52,46.85,177.81,0.88,0.64,demo_soil_report_2.pdf,2026-12-11 11:53:21
+75350a62-cec0-48cb-ace0-5f577b6f29d2,FARMER013,Manoj Kumar,2026-11-02,Red Soil,5.2,161.45,20.66,160.97,0.37,0.58,demo_soil_report_2.pdf,2026-12-11 11:53:21
+03b4318a-8d47-4320-ae64-2593a255f293,FARMER014,Ashok Pawar,2026-11-29,Alluvial Soil,6.5,272.4,53.6,217.73,0.76,0.39,demo_soil_report_2.pdf,2026-12-11 11:53:21
+ef0acdd8-fac3-4615-98ec-4dece20ee962,FARMER015,Kiran Patil,2026-11-16,Black Soil,7.8,228.54,51.07,277.64,0.87,0.99,demo_soil_report_2.pdf,2026-12-11 11:53:21
